@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 # Keep every main build: each push produces a distinct release artifact
 concurrency:
